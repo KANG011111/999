@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="GitHub 工具清單：Facebook 貼文文字轉換器、前端字幕截圖工具、字幕合併工具">
+  <title>我的 GitHub 工具</title>
+  <style>
+    /* 通用設定 */
+    body {
+      font-family: "Noto Sans TC", system-ui, Arial, sans-serif;
+      margin: 0;
+      padding: 24px;
+      background: #0f172a;
+      color: #e5e7eb;
+      text-align: center;
+    }
+
+    /* Header */
+    header h1 {
+      font-size: 28px;
+      margin-bottom: 8px;
+    }
+    header p {
+      color: #9ca3af;
+      margin-bottom: 24px;
+    }
+
+    /* Grid 佈局 */
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    @media (min-width: 768px) {
+      .grid {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+      }
+    }
+
+    /* 按鈕 */
+    .btn {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 24px 32px;
+      border-radius: 16px;
+      font-size: 28px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      min-height: 100px;
+    }
+    .btn small {
+      display: block;
+      font-size: 14px;
+      font-weight: normal;
+      color: #d1d5db;
+      margin-top: 4px;
+    }
+
+    /* 個別顏色 */
+    .btn1 { background: #3B82F6; color: #fff; }
+    .btn1:hover { background: #2563EB; }
+
+    .btn2 { background: #10B981; color: #fff; }
+    .btn2:hover { background: #059669; }
+
+    .btn3 { background: #F59E0B; color: #111827; }
+    .btn3:hover { background: #D97706; }
+
+    /* Footer */
+    footer {
+      margin-top: 32px;
+      font-size: 14px;
+      color: #9ca3af;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>我的 GitHub 工具</h1>
+    <p>點擊按鈕快速使用工具（新分頁開啟）。</p>
+  </header>
+
+  <main>
+    <div class="grid">
+      <a class="btn btn1" href="https://kang011111.github.io/fb-post/" target="_blank" rel="noopener noreferrer">
+        Facebook 貼文文字轉換器
+        <small>快速整理貼文格式</small>
+      </a>
+
+      <a class="btn btn2" href="https://kang011111.github.io/videoprintwithsubcutter-v2/" target="_blank" rel="noopener noreferrer">
+        前端字幕截圖工具
+        <small>影片＋字幕一鍵截圖</small>
+      </a>
+
+      <a class="btn btn3" href="https://kang011111.github.io/subcombine/" target="_blank" rel="noopener noreferrer">
+        字幕合併工具
+        <small>合併多個字幕檔案</small>
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 我的 GitHub 工具清單</p>
+  </footer>
+</body>
+</html>
